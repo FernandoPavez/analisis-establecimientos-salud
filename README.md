@@ -34,6 +34,19 @@ La carpeta `resultados/` queda con la base `salud.db`, los datos limpios y un CS
 
 Para contar se usan solo establecimientos vigentes: quedan fuera los cerrados, los programas y las unidades de atención. Las comunas sin ningún establecimiento no aparecen en los resultados.
 
+## Conclusiones
+
+Calculadas sobre 5.887 registros descargados el 15-12-2026. Quedan 5.026 establecimientos vigentes en 344 comunas.
+
+- La Región Metropolitana concentra la mayor cantidad (988) y Aysén la menor (57).
+- El 56,8 % es público (2.855) y el 41 % privado (2.060). El resto es de Fuerzas Armadas y de Orden, Gendarmería o no tiene dato.
+- Ñuble es la región con mayor proporción pública (77,9 %) y Arica y Parinacota la menor (21,8 %).
+- El tipo más común es la Posta de Salud Rural (1.116).
+- 784 establecimientos registran servicio de urgencia; en 131 no hay dato.
+- 15 comunas tienen un solo establecimiento vigente.
+
+**Límites del análisis:** se cuentan establecimientos, no su tamaño ni capacidad (un laboratorio pesa lo mismo que un hospital), y no se compara con la población de cada región.
+
 ## Tablero en Power BI
 
 Pendiente.
